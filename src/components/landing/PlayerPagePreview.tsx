@@ -9,7 +9,7 @@ import {
   BarChart3,
 } from "lucide-react";
 import { Button } from "@/components/ui/Button";
-import { EXAMPLE_PLAYER } from "@/lib/constants";
+import { EXAMPLE_PLAYER, SITE } from "@/lib/constants";
 
 function formatStat(value: number): string {
   return Number.isInteger(value) ? value.toFixed(1) : String(value);
@@ -63,7 +63,7 @@ export function PlayerPagePreview() {
               <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/2 px-4 py-3">
                 <div className="h-2 w-2 shrink-0 rounded-full bg-green-400" />
                 <code className="truncate text-sm text-white/60">
-                  {EXAMPLE_PLAYER.slug}.cardseason.it
+                  {EXAMPLE_PLAYER.slug}.{SITE.host}
                 </code>
               </div>
               <p className="text-xs text-white/35">

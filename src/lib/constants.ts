@@ -3,7 +3,8 @@ export const SITE = {
   tagline: "Il profilo che i club aprono.",
   description:
     "Card atleta e player page per cestisti. Crea il tuo profilo, condividilo con club e scout e costruisci visibilità durante la stagione.",
-  url: "https://cardseason.it",
+  url: "https://cardseason.katahero.com",
+  host: "cardseason.katahero.com",
   email: "ciao@cardseason.it",
 } as const;
 

@@ -5,7 +5,7 @@ import { motion, AnimatePresence, type PanInfo } from "framer-motion";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/Button";
-import { HERO } from "@/lib/constants";
+import { HERO, SITE } from "@/lib/constants";
 
 const fadeUp = {
   initial: { opacity: 0, y: 28 },
@@ -126,7 +126,7 @@ function LinkPreview() {
           <span className="h-2 w-2 rounded-full bg-white/15" />
           <span className="h-2 w-2 rounded-full bg-white/10" />
           <div className="ml-2 flex-1 truncate rounded-md bg-black/40 px-3 py-1.5 text-[11px] text-white/35">
-            cardseason.it/tuo-nome
+            {SITE.host}/tuo-nome
           </div>
         </div>
 
