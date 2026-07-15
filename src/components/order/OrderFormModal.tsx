@@ -353,7 +353,7 @@ export function OrderFormModal({ model, onClose }: OrderFormModalProps) {
                       <label
                         key={section.id}
                         className={cn(
-                          "flex cursor-pointer items-center gap-3 rounded-lg border px-3 py-2.5 transition-colors",
+                          "flex cursor-pointer items-start gap-3 rounded-lg border px-3 py-3 transition-colors",
                           form.extraSections.includes(section.id)
                             ? "border-cyan-500/30 bg-cyan-500/10"
                             : "border-white/5 bg-white/2 hover:border-white/10"
@@ -363,10 +363,15 @@ export function OrderFormModal({ model, onClose }: OrderFormModalProps) {
                           type="checkbox"
                           checked={form.extraSections.includes(section.id)}
                           onChange={() => toggleSection(section.id)}
-                          className="accent-cyan-400"
+                          className="mt-0.5 accent-cyan-400"
                         />
-                        <span className="text-sm text-white/70">
-                          {section.name}
+                        <span className="min-w-0 flex-1">
+                          <span className="block text-sm font-medium text-white/80">
+                            {section.name}
+                          </span>
+                          <span className="mt-0.5 block text-xs leading-relaxed text-white/40">
+                            {section.description}
+                          </span>
                         </span>
                       </label>
                     ))}
