@@ -44,6 +44,7 @@ export function PlayerPagePreview() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6 }}
+            className="text-center lg:text-left"
           >
             <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-cyan-400">
               Player page · Basket
@@ -53,14 +54,14 @@ export function PlayerPagePreview() {
               <br />
               <span className="text-white/50">i club vogliono vedere.</span>
             </h2>
-            <p className="mt-6 max-w-md text-lg leading-relaxed text-white/50">
+            <p className="mx-auto mt-6 max-w-md text-lg leading-relaxed text-white/50 lg:mx-0">
               Pitch scout, statistiche LNP, video, status mercato e highlights
               mensili — tutto in una player page professionale, pronta da
               condividere con procuratori e società.
             </p>
 
-            <div className="mt-8 flex flex-col gap-3">
-              <div className="flex items-center gap-3 rounded-xl border border-white/5 bg-white/2 px-4 py-3">
+            <div className="mt-8 flex flex-col items-center gap-3 lg:items-start">
+              <div className="flex w-full max-w-md items-center gap-3 rounded-xl border border-white/5 bg-white/2 px-4 py-3">
                 <div className="h-2 w-2 shrink-0 rounded-full bg-green-400" />
                 <code className="truncate text-sm text-white/60">
                   {EXAMPLE_PLAYER.slug}.{SITE.host}
@@ -71,7 +72,7 @@ export function PlayerPagePreview() {
               </p>
             </div>
 
-            <div className="mt-8">
+            <div className="mt-8 flex flex-col items-center lg:items-start">
               <Button
                 href={EXAMPLE_PLAYER.url}
                 target="_blank"
@@ -102,7 +103,7 @@ export function PlayerPagePreview() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="relative"
+            className="relative mx-auto w-full max-w-lg lg:mx-0 lg:max-w-none"
           >
             <div className="absolute -inset-4 rounded-3xl bg-linear-to-br from-cyan-500/10 via-transparent to-white/5 blur-2xl" />
 
